@@ -1,0 +1,9 @@
+{
+  "tempMK": 150,
+  "confinementS": 3.0,
+  "density20": 1.0,
+  "heatingMW": 50,
+  "material": "tungsten",
+  "gridDemandGW": 10,
+  "plantMW": 500
+}
